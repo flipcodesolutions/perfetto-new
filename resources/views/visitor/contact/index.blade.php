@@ -1,11 +1,12 @@
 @extends('visitor.layouts.app')
 
 @section('title', 'Contact')
-@section('seo_title', 'Contact Perfetto Solutions | Surendranagar Head Office & Rajkot Branch')
+@section('seo_title', 'Contact Perfetto Solutions | Rajkot & Surendranagar')
 @section('meta_description', 'Contact Perfetto Solutions for web, app, CRM, and custom software development. Reach us by
     form, email, phone, or office location.')
-@section('meta_keywords', 'contact IT company, software development consultation, web development contact, mobile app
-    project inquiry')
+@section('meta_keywords',
+    'contact IT company Rajkot, software development consultation Gujarat, web development contact,
+    mobile app project inquiry, CRM development contact')
 @section('canonical_url', route('contact'))
 @section('og_type', 'website')
 @section('og_image', asset('images/logo.png'))
@@ -18,7 +19,7 @@
       "@@graph": [
         {
           "@@type": "ContactPage",
-          "name": "Contact Perfetto Solutions | Surendranagar Head Office & Rajkot Branch",
+          "name": "Contact Perfetto Solutions | Rajkot & Surendranagar",
           "url": "{{ route('contact') }}",
           "description": "Contact Perfetto Solutions for web, app, CRM, and custom software development. Reach us by form, email, phone, or office location.",
           "isPartOf": {
@@ -44,6 +45,46 @@
               "item": "{{ route('contact') }}"
             }
           ]
+        }
+      ]
+    }
+  </script>
+    <script type="application/ld+json">
+    {
+      "@@context": "https://schema.org",
+      "@@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@@type": "Question",
+          "name": "What IT services does Perfetto Solutions provide?",
+          "acceptedAnswer": {
+            "@@type": "Answer",
+            "text": "We offer website development, mobile app development, CRM and e-commerce solutions, UI/UX design, and ongoing maintenance and support for businesses in Gujarat and worldwide."
+          }
+        },
+        {
+          "@@type": "Question",
+          "name": "Where are Perfetto Solutions offices located?",
+          "acceptedAnswer": {
+            "@@type": "Answer",
+            "text": "We have offices in Surendranagar (Ajay Arcade, Jawahar Chock) and Rajkot (Shiromani Complex, Bhupendra Road Corner, Trikon Baug), Gujarat, India."
+          }
+        },
+        {
+          "@@type": "Question",
+          "name": "How can I get in touch for a new project?",
+          "acceptedAnswer": {
+            "@@type": "Answer",
+            "text": "Use the contact form on this page, email info@perfettosolutions.in, or call +91 94269 75796. Share your goals and timeline and we will respond with next steps."
+          }
+        },
+        {
+          "@@type": "Question",
+          "name": "What are your business hours?",
+          "acceptedAnswer": {
+            "@@type": "Answer",
+            "text": "Our team is available Monday through Friday, 9:00 AM to 6:00 PM."
+          }
         }
       ]
     }
@@ -130,6 +171,42 @@
                         <p class="contact-info-item mb-4"><i class="fa-solid fa-phone"></i>+91 94269 75796</p>
                         <h5 class="fw-bold text-primary mb-3">Business Hours</h5>
                         <p class="mb-0 text-muted-custom">Monday - Friday: 9:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FAQ (visible content matches FAQPage structured data) -->
+            <div class="row mt-5">
+                <div class="col-12">
+                    <h2 class="section-title mb-3">Frequently asked questions</h2>
+                    <p class="section-subtitle mb-4">
+                        Quick answers about how to reach us and what we build.
+                    </p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="info-card mb-3">
+                        <h3 class="h5 fw-bold">What IT services does Perfetto Solutions provide?</h3>
+                        <p class="mb-0 text-muted-custom">We offer website development, mobile app development, CRM and
+                            e-commerce solutions, UI/UX design, and ongoing maintenance and support for businesses in
+                            Gujarat and worldwide.</p>
+                    </div>
+                    <div class="info-card mb-3">
+                        <h3 class="h5 fw-bold">Where are Perfetto Solutions offices located?</h3>
+                        <p class="mb-0 text-muted-custom">We have offices in Surendranagar (Ajay Arcade, Jawahar Chock)
+                            and Rajkot (Shiromani Complex, Bhupendra Road Corner, Trikon Baug), Gujarat, India.</p>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="info-card mb-3">
+                        <h3 class="h5 fw-bold">How can I get in touch for a new project?</h3>
+                        <p class="mb-0 text-muted-custom">Use the contact form on this page, email
+                            info@perfettosolutions.in, or call +91 94269 75796. Share your goals and timeline and we will
+                            respond with next steps.</p>
+                    </div>
+                    <div class="info-card mb-3">
+                        <h3 class="h5 fw-bold">What are your business hours?</h3>
+                        <p class="mb-0 text-muted-custom">Our team is available Monday through Friday, 9:00 AM to 6:00
+                            PM.</p>
                     </div>
                 </div>
             </div>

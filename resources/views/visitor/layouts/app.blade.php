@@ -106,7 +106,19 @@
               "@@type": "ContactPoint",
               "telephone": "+91 94269 75796",
               "contactType": "customer service",
-              "areaServed": "Worldwide"
+              "areaServed": ["IN", "Worldwide"]
+            },
+            "openingHoursSpecification": {
+              "@@type": "OpeningHoursSpecification",
+              "dayOfWeek": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday"
+              ],
+              "opens": "09:00",
+              "closes": "18:00"
             }
           }
         ]
@@ -120,7 +132,8 @@
     <nav class="navbar navbar-expand-lg sticky-top main-navbar py-3">
         <div class="container">
             <a class="navbar-brand d-flex align-items-center" href="{{ route('home') }}">
-                <img src="{{ asset('images/logo.png') }}" alt="Perfetto Solutions Logo" class="brand-logo" />
+                <img src="{{ asset('images/logo.png') }}" alt="Perfetto Solutions Logo"
+                    title="Perfetto Solutions — IT company in Rajkot and Surendranagar" class="brand-logo" />
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar"
                 aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">

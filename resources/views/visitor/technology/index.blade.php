@@ -43,6 +43,25 @@
                 "item": "{{ route('technology') }}"
               }
             ]
+          },
+          {
+            "@@type": "ItemList",
+            "name": "Technologies and platforms used by Perfetto Solutions",
+            "description": "Core web, mobile, CMS, commerce, and design tools we use to deliver client projects.",
+            "numberOfItems": 11,
+            "itemListElement": [
+              { "@@type": "ListItem", "position": 1, "item": { "@@type": "Thing", "name": "React JS" } },
+              { "@@type": "ListItem", "position": 2, "item": { "@@type": "Thing", "name": "Node.js" } },
+              { "@@type": "ListItem", "position": 3, "item": { "@@type": "Thing", "name": "Laravel" } },
+              { "@@type": "ListItem", "position": 4, "item": { "@@type": "Thing", "name": "React Native" } },
+              { "@@type": "ListItem", "position": 5, "item": { "@@type": "Thing", "name": "Flutter" } },
+              { "@@type": "ListItem", "position": 6, "item": { "@@type": "Thing", "name": "WordPress" } },
+              { "@@type": "ListItem", "position": 7, "item": { "@@type": "Thing", "name": "Shopify" } },
+              { "@@type": "ListItem", "position": 8, "item": { "@@type": "Thing", "name": "Squarespace" } },
+              { "@@type": "ListItem", "position": 9, "item": { "@@type": "Thing", "name": "Figma" } },
+              { "@@type": "ListItem", "position": 10, "item": { "@@type": "Thing", "name": "Component design systems" } },
+              { "@@type": "ListItem", "position": 11, "item": { "@@type": "Thing", "name": "Interactive prototypes" } }
+            ]
           }
         ]
       }

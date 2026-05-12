@@ -6,8 +6,8 @@
     'Perfetto Solutions helps businesses with web development, app development, CRM solutions,
     and scalable digital transformation services.')
 @section('meta_keywords',
-    'IT solutions, web development company, app development company, CRM development, e-commerce
-    solutions')
+    'IT company Rajkot, web development company Gujarat, software company Surendranagar, IT solutions,
+    app development company, CRM development, e-commerce solutions')
 @section('canonical_url', route('home'))
 @section('og_type', 'website')
 @section('og_image', asset('images/logo.png'))
