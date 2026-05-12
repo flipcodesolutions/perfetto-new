@@ -1,0 +1,97 @@
+@extends('visitor.layouts.app')
+
+@section('title', 'Contact')
+@section('seo_title', 'Contact Perfetto Solutions | Rajkot Office')
+@section('meta_description', 'Contact Perfetto Solutions for web, app, CRM, and custom software development. Reach us by form, email, phone, or office location.')
+@section('meta_keywords', 'contact IT company, software development consultation, web development contact, mobile app project inquiry')
+@section('canonical_url', route('contact'))
+@section('og_type', 'website')
+
+@section('content')
+  <!-- Page Header -->
+  <section class="hero-section py-5">
+    <div class="container text-center">
+      <h1 class="hero-title reveal-up">Contact Us</h1>
+      <p class="hero-subtitle mx-auto reveal-up delay-1">
+        Let us know your project needs and we will help you build the right IT solution.
+      </p>
+    </div>
+  </section>
+
+  <section class="section-padding">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Contact Form -->
+        <div class="col-lg-7">
+          <div class="info-card">
+            <h4 class="fw-bold mb-3">Send a Message</h4>
+            <form>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="name" class="form-label">Name</label>
+                  <input type="text" class="form-control" id="name" placeholder="Your name" required />
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label">Email</label>
+                  <input type="email" class="form-control" id="email" placeholder="you@example.com" required />
+                </div>
+                <div class="col-md-6">
+                  <label for="phone" class="form-label">Phone</label>
+                  <input type="tel" class="form-control" id="phone" placeholder="+1 234 567 890" required />
+                </div>
+                <div class="col-md-6">
+                  <label for="subject" class="form-label">Subject</label>
+                  <input type="text" class="form-control" id="subject" placeholder="Project inquiry" required />
+                </div>
+                <div class="col-12">
+                  <label for="message" class="form-label">Message</label>
+                  <textarea
+                    class="form-control"
+                    id="message"
+                    rows="5"
+                    placeholder="Tell us about your requirements..."
+                    required
+                  ></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn btn-primary px-4">Submit</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Contact Details -->
+        <div class="col-lg-5">
+          <div class="info-card h-100">
+            <h4 class="fw-bold mb-3">Contact Information</h4>
+            <p class="contact-info-item mb-3">
+              <i class="fa-solid fa-location-dot"></i>250, 2nd Floor, Shiromani Complex, Bhupendra Road Corner,
+              Opposite Balaji Hanuman Temple, One Way Opposite Bapu Bawla, Trikon Baug, Rajkot
+            </p>
+            <p class="contact-info-item mb-3">
+              <i class="fa-solid fa-envelope"></i>info@technovait.com
+            </p>
+            <p class="contact-info-item mb-4"><i class="fa-solid fa-phone"></i>+1 (555) 123-4567</p>
+            <h5 class="fw-bold text-primary mb-3">Business Hours</h5>
+            <p class="mb-0 text-muted-custom">Monday - Friday: 9:00 AM - 6:00 PM</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Map -->
+      <div class="row mt-4">
+        <div class="col-12">
+          <iframe
+            class="map-frame"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Shiromani+Complex+Bhupendra+Road+Corner+Trikon+Baug+Rajkot&output=embed"
+            title="Company Location Map"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+@endsection
