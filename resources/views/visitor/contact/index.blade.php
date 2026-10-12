@@ -2,7 +2,8 @@
 
 @section('title', 'Contact')
 @section('seo_title', 'Contact Perfetto Solutions | Rajkot & Surendranagar')
-@section('meta_description', 'Contact Perfetto Solutions for web, app, CRM, and custom software development. Reach us by
+@section('meta_description',
+    'Contact Perfetto Solutions for web, app, CRM, and custom software development. Reach us by
     form, email, phone, or office location.')
 @section('meta_keywords',
     'contact IT company Rajkot, software development consultation Gujarat, web development contact,
@@ -159,12 +160,12 @@
                             Jawahar Chock,
                             Surendranagar 363001, Gujarat, India
                         </p>
-                        <p class="contact-info-item mb-3">
+                        <!-- <p class="contact-info-item mb-3">
                             <i class="fa-solid fa-location-dot"></i><strong>Rajkot Office :</strong> 250, 2nd Floor,
                             Shiromani Complex, Bhupendra Road Corner, Opposite Balaji Hanuman Temple, One Way Opposite Bapu
                             Bawla,
                             Trikon Baug, Rajkot
-                        </p>
+                        </p> -->
                         <p class="contact-info-item mb-3">
                             <i class="fa-solid fa-envelope"></i>info@perfettosolutions.in
                         </p>
@@ -214,9 +215,10 @@
             <!-- Map -->
             <div class="row mt-4">
                 <div class="col-12">
-                    <iframe class="map-frame" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"
-                        src="https://www.google.com/maps?q=Shiromani+Complex+Bhupendra+Road+Corner+Trikon+Baug+Rajkot&output=embed"
-                        title="Company Location Map"></iframe>
+                    <iframe class="map-frame"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.975537847508!2d71.63136827560314!3d22.726206779382583!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395941657d89cd51%3A0xc36841c530c5b376!2sPERFETTO%20SOLUTIONS!5e1!3m2!1sen!2sin!4v1791788241985!5m2!1sen!2sin"
+                        width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                        referrerpolicy="strict-origin-when-cross-origin"></iframe>
                 </div>
             </div>
         </div>

@@ -222,13 +222,7 @@
                         Arcade,
                         Jawahar Chock, Surendranagar 363001, Gujarat, India
                     </p>
-                    <p class="mb-2">
-                        <i class="fa-solid fa-location-dot footer-icon"></i><strong>Rajkot Office:</strong> 250, 2nd
-                        Floor,
-                        Shiromani Complex, Bhupendra Road Corner, Opposite Balaji Hanuman Temple, One Way Opposite Bapu
-                        Bawla,
-                        Trikon Baug, Rajkot
-                    </p>
+                   
                     <p class="mb-2">
                         <i class="fa-solid fa-envelope footer-icon"></i>
                         <a href="mailto:info@perfettosolutions.in"
