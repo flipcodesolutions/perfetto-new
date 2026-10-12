@@ -177,40 +177,7 @@
             </div>
 
             <!-- FAQ (visible content matches FAQPage structured data) -->
-            <div class="row mt-5">
-                <div class="col-12">
-                    <h2 class="section-title mb-3">Frequently asked questions</h2>
-                    <p class="section-subtitle mb-4">
-                        Quick answers about how to reach us and what we build.
-                    </p>
-                </div>
-                <div class="col-lg-6">
-                    <div class="info-card mb-3">
-                        <h3 class="h5 fw-bold">What IT services does Perfetto Solutions provide?</h3>
-                        <p class="mb-0 text-muted-custom">We offer website development, mobile app development, CRM and
-                            e-commerce solutions, UI/UX design, and ongoing maintenance and support for businesses in
-                            Gujarat and worldwide.</p>
-                    </div>
-                    <div class="info-card mb-3">
-                        <h3 class="h5 fw-bold">Where are Perfetto Solutions offices located?</h3>
-                        <p class="mb-0 text-muted-custom">We have offices in Surendranagar (Ajay Arcade, Jawahar Chock)
-                            and Rajkot (Shiromani Complex, Bhupendra Road Corner, Trikon Baug), Gujarat, India.</p>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-                    <div class="info-card mb-3">
-                        <h3 class="h5 fw-bold">How can I get in touch for a new project?</h3>
-                        <p class="mb-0 text-muted-custom">Use the contact form on this page, email
-                            info@perfettosolutions.in, or call +91 94269 75796. Share your goals and timeline and we will
-                            respond with next steps.</p>
-                    </div>
-                    <div class="info-card mb-3">
-                        <h3 class="h5 fw-bold">What are your business hours?</h3>
-                        <p class="mb-0 text-muted-custom">Our team is available Monday through Friday, 9:00 AM to 6:00
-                            PM.</p>
-                    </div>
-                </div>
-            </div>
+         
 
             <!-- Map -->
             <div class="row mt-4">
